@@ -3,11 +3,12 @@
     "id": "com.my.xiuxian.vela",
     "restype": "quick_app",
     "name": "修仙",
-    "description": "手环上的挂机修仙 RPG：81 级境界、回合制战斗、装备四件套、灵宠、宗门、炼丹、秘境与轮回转世。挂着自动涨修为，离线也在修。首次打开输入作者发放的激活码即可永久解锁。",
+    "description": "手环上的挂机修仙小游戏：九大境界 81 层、回合制战斗、坊市炼丹、宗门灵宠，退出后也照样修炼。首次打开输作者发放的激活码即可永久解锁。",
     "preview": [
       "media/preview1.png",
       "media/preview2.png",
-      "media/preview3.png"
+      "media/preview3.png",
+      "media/preview4.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
@@ -21,17 +22,15 @@
   "links": [],
   "downloads": {
     "xmb11": {
-      "version": "6.2.0",
+      "version": "6.2.1",
       "file_name": "downloads/narrow_rect_com.my.xiuxian.vela.rpk",
-      "versionCode": 62
+      "versionCode": 63
     },
     "xmb11nfc": {
-      "version": "6.2.0",
+      "version": "6.2.1",
       "file_name": "downloads/narrow_rect_com.my.xiuxian.vela.rpk",
-      "versionCode": 62
+      "versionCode": 63
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
